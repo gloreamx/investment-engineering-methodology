@@ -1,1 +1,13 @@
-I translate investment logic into actionable quantitative strategies through: mathematical modeling, programming implementation, and backtesting validation.
+# 投资工程化
+
+> 用工程思维打造“工业级”投资
+
+这是徐成撰写的投资方法论演示文稿，讨论如何把投资研究、决策和组合管理变成可验证、可复用、可迭代的流程。
+
+[阅读 PDF 演示文稿](./investment-engineering-methodology.pdf) · [查看 Typst 源文件](./investment-engineering-methodology.typ)
+
+## 内容概览
+
+- **投资工程化** 将投资逻辑转化为可检验的假设，通过数据建模和回测验证建立策略库，再根据收益目标、波动约束和投资范围为产品选配策略。
+- **主观投资策略** 用研究地图、决策清单、风险预算和案例复盘规范投资流程，涵盖均衡价值、深度价值和成长股策略。
+- **量化投资策略** 介绍基本面与量价因子的筛选、合成和组合构建，并以资本开支周期、预收款景气度为例，讨论如何将基本面判断转化为可回测的模型。
