@@ -12,7 +12,7 @@
   ),
 )
 #set document(title: "用工程思维打造“工业级”投资", author: "徐成")
-#set text(font: "Microsoft YaHei", lang: "zh", region: "CN")
+#set text(font: "SimHei", lang: "zh", region: "CN")
 #show figure.where(kind: table): set figure.caption(position: top)
 
 #let box-style = (
