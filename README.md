@@ -1,0 +1,1 @@
+I translate investment logic into actionable quantitative strategies through: mathematical modeling, programming implementation, and backtesting validation.
